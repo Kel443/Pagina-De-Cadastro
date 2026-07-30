@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./images/favicon-32x32.png" type="image/x-icon">
+  <link rel="stylesheet" href="Style/style.css">
+  <title>Cadastro De Usuario</title>
+</head>
+<body>
+  <form class="Form" action="Cadastro.php" method="post">
+    <h1>Entre em contato conosco</h1>
+
+    <div class="divFlex">
+      <div class="divInput">
+        <label class="labelNome label" for="Nome">Nome</label>
+        <input class="Nome" type="text" name="Nome" id="Nome">
+        <p class="AlertaErro" id="AlertaErro">Este campo é obrigatório</p>
+      </div>
+      <div class="divInput">
+        <label class="LabelSobre label" for="Sobrenome">Sobrenome</label>
+        <input class="Sobrenome" type="text" name="Sobrenome" id="Sobrenome">
+        <p class="AlertaErrosobre" id="AlertaErrosobre">Este campo é obrigatório</p>
+      </div>
+    </div>
+    <label class="label" for="email">Endereço de e-mail</label>
+    <input class="email" type="text" name="email" id="email">
+    <p class="AlertaEmail" id="AlertaEmail">Este campo é obrigatório</p>
+    
+    <p class="TipoConsulta">Tipo de consulta</p>
+    <div class="divFlex">
+      <div class="divInput">
+        <button class="btnRadio1" type="button" id="btnRadio1">
+          <input type="radio" name="ConsultaGeral" id="ConsultaGeral">
+          <label for="ConsultaGeral"> Consulta geral</label>
+        </button>
+        <p class="AlertaErro" id="AlertaErroRdio">Selecione um tipo de consulta</p>
+      </div>
+      <div class="divInput">
+        <button class="btnRadio2" type="button" id="btnRadio2">
+          <input type="radio" name="ConsultaGeral" id="suporte">
+          <label for="suporte"> Suporte</label>
+        </button>
+      </div>
+    </div>
+    <label class="label"  for="Textare">Mensagem</label>
+    <textarea class="Textare"  name="Textare" id="Textare"></textarea>
+    <p class="textareErro" id="textareErro">Este campo é obrigatório</p>
+
+    <div class="ConcordarMSG">
+      <input class="MSG" type="checkbox" name="MSG" id="MSG">
+      <label class="LabelMSG" for="MSG">
+        Eu concordo em ser contatado pela equipe
+      </label>
+    </div>
+    <p class="AlertaConcorda" id="AlertaConcorda">Para enviar este formulário, concorde em ser contatado.</p>
+
+    <button class="Btnsubmit" type="submit" id="BtnSubmit">Enviar</button>
+    
+  </form>
+</body>
+<script src="Script/script.js"></script>
+</html>

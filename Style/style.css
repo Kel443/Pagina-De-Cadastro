@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+};
+
+:root {
+  --background:#dff1e7;
+  --texAlertaErro:#d73c3c;
+  --textAlertaOk:#0c7d69;
+  --ClickBotão:#87a3a6;
+  --Formulario:#ffffff;
+  --Texto:#2b4246;
+}
+
+body{
+  background-color:#dff1e7;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  font-family: "Karla", sans-serif;
+}
+.Form{
+  background-color:#ffffff ;
+  width: 35vw;
+  color: #2b4246;
+  padding: 2vw;
+  display: flex;
+  border-radius: 1vw;
+  flex-direction:column;
+}
+h1{
+  margin-bottom: 2vh;
+}
+.divFlex{
+  display: flex;
+}
+.divInput{
+  display: flex;
+  flex-direction: column;
+}
+.ConcordarMSG{
+  display: flex;
+}
+.Nome{
+  width: 15.5vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.Sobrenome{
+  width: 16.1vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.Sobrenome, .LabelSobre{
+  margin-left: 1vw;
+}
+
+.email{
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.btnRadio1{
+  width: 16.7vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+  background-color:#ffffff ;
+}
+
+.btnRadio2{
+  width: 16.3vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-left: -1vw;
+  margin-bottom: 2vh;
+  border: 2px solid #00000025;
+  margin-left: 2vw;
+  background-color:#ffffff ;
+}
+.Textare{
+  border: 1px solid rgba(0, 0, 0, 0.144);
+  height: 15vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+}
+.MSG{
+  border: 2px solid rgba(0, 0, 0, 0.144);
+  margin-bottom: 2vh;
+}
+.LabelMSG{
+  margin-left: 1vw;
+  margin-bottom: 2vh;
+}
+
+.Btnsubmit{
+  padding: 2vh;
+  border-radius: 5px;
+  margin-bottom: 1vh;
+  background-color: #0c7d69;
+  color: white;
+  font-size: 1rem;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.Btnsubmit:hover{
+  background-color: #2b4246;
+}
+.label{
+  margin-bottom: 5px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.TipoConsulta{
+  margin-bottom: 5px;
+}
+.AlertaErro{
+  display: none;
+  margin-top: -2vh;
+  margin-bottom: 1vh;
+  color: #d73c3c;
+}
+.AlertaErrosobre{
+  display: none;
+  margin-left: 1vw;
+  margin-top: -2vh;
+  margin-bottom: 1vh;
+  color: #d73c3c;
+}
+.AlertaEmail{
+  display: none;
+  margin-top: -2vh;
+  margin-bottom: 1vh;
+  color: #d73c3c;
+}
+.textareErro{
+  color: #d73c3c;
+  margin-top: -2vh;
+  display: none;
+}
+.AlertaConcorda{
+  display: none;
+  margin-top: -2vh;
+  margin-bottom: 1vh;
+  color: #d73c3c;
+}
+@media (max-width: 900px){
+  .Form{
+  background-color:#ffffff ;
+  width: 90vw;
+  color: #2b4246;
+  padding: 2vw;
+  display: flex;
+  border-radius: 4vw;
+  flex-direction:column;
+} 
+.Nome{
+  width: 39vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.Sobrenome{
+  width: 39vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.btnRadio1{
+  width: 44vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+  background-color:#ffffff ;
+}
+
+.btnRadio2{
+  width: 44vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-left: -1vw;
+  margin-bottom: 2vh;
+  border: 2px solid #00000025;
+  margin-left: 2vw;
+  background-color:#ffffff ;
+}
+}
+@media (max-width: 375px) {
+  .Form{
+  background-color:#ffffff ;
+  width: 90vw;
+  color: #2b4246;
+  padding: 2vw;
+  display: flex;
+  border-radius: 4vw;
+  flex-direction:column;
+} 
+.Nome{
+  width: 39vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.Sobrenome{
+  width: 39vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+}
+.btnRadio1{
+  width: 44vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-bottom: 2vh;
+  border: 2px solid rgba(0, 0, 0, 0.144);
+  background-color:#ffffff ;
+}
+
+.btnRadio2{
+  width: 44vw;
+  padding: 1vh;
+  border-radius: 5px;
+  margin-left: -1vw;
+  margin-bottom: 2vh;
+  border: 2px solid #00000025;
+  margin-left: 2vw;
+  background-color:#ffffff ;
+}
+}
